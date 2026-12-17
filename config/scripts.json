@@ -1,0 +1,102 @@
+{
+  "en": {
+    "voice": "en-US-AndrewNeural",
+    "segments": [
+      {
+        "rate": "+2%",
+        "pitch": "+1Hz",
+        "text": "Cracking your neck too aggressively can tear a vital artery and trigger a stroke."
+      },
+      {
+        "rate": "-1%",
+        "pitch": "-1Hz",
+        "text": "Running up both sides of your spine are the vertebral arteries, two vessels that deliver oxygen-rich blood straight to the back of your brain."
+      },
+      {
+        "rate": "+1%",
+        "pitch": "+0Hz",
+        "text": "A sharp, forceful twist can rip the delicate inner lining of one of these vessels. Doctors call this an arterial dissection."
+      },
+      {
+        "rate": "-1%",
+        "pitch": "-2Hz",
+        "text": "Once that lining tears, blood pushes into the artery wall itself, pinching the channel narrower and choking off normal flow."
+      },
+      {
+        "rate": "+0%",
+        "pitch": "-1Hz",
+        "text": "Worse, a blood clot can form right at the tear, break loose, and travel up into the brain until it blocks a vessel completely."
+      },
+      {
+        "rate": "-2%",
+        "pitch": "-2Hz",
+        "text": "Cut off from oxygen, brain cells rapidly begin to die—causing an ischemic stroke."
+      },
+      {
+        "rate": "-1%",
+        "pitch": "-1Hz",
+        "text": "While this complication is rare, researchers still cannot pin down the exact risk behind neck cracking."
+      },
+      {
+        "rate": "+1%",
+        "pitch": "+1Hz",
+        "text": "Still, if you ever experience a sudden severe headache, dizziness, double vision, weakness, or trouble speaking after twisting your neck, seek emergency medical care right away."
+      },
+      {
+        "rate": "-2%",
+        "pitch": "-1Hz",
+        "text": "Whenever your neck feels stiff, stretch gently instead—and avoid forceful twisting altogether."
+      }
+    ]
+  },
+  "es": {
+    "voice": "es-MX-JorgeNeural",
+    "segments": [
+      {
+        "rate": "+2%",
+        "pitch": "+1Hz",
+        "text": "Tronarte el cuello con demasiada fuerza puede desgarrar una arteria vital y provocar un derrame cerebral."
+      },
+      {
+        "rate": "-1%",
+        "pitch": "-1Hz",
+        "text": "A ambos lados de tu columna suben las arterias vertebrales, dos vasos que llevan sangre rica en oxígeno directamente a la parte posterior de tu cerebro."
+      },
+      {
+        "rate": "+1%",
+        "pitch": "+0Hz",
+        "text": "Un giro brusco o excesivo puede rasgar el revestimiento interno de una de estas arterias. En medicina, esto se conoce como disección arterial."
+      },
+      {
+        "rate": "-1%",
+        "pitch": "-2Hz",
+        "text": "Cuando ese tejido se rompe, la sangre se filtra dentro de la propia pared arterial, estrechando el conducto y reduciendo el flujo sanguíneo."
+      },
+      {
+        "rate": "+0%",
+        "pitch": "-1Hz",
+        "text": "Además, puede formarse un coágulo justo en el desgarro, desprenderse y viajar hacia el cerebro hasta bloquear por completo una arteria."
+      },
+      {
+        "rate": "-2%",
+        "pitch": "-2Hz",
+        "text": "Sin suficiente oxígeno, las neuronas comienzan a morir rápidamente, provocando un accidente cerebrovascular isquémico."
+      },
+      {
+        "rate": "-1%",
+        "pitch": "-1Hz",
+        "text": "Aunque esta complicación es poco frecuente, el riesgo exacto de tronarse el cuello sigue sin estar del todo claro."
+      },
+      {
+        "rate": "+1%",
+        "pitch": "+1Hz",
+        "text": "Aun así, si después de manipular tu cuello notas un dolor de cabeza repentino e intenso, mareos, visión doble, debilidad o dificultad para hablar, busca atención médica de inmediato."
+      },
+      {
+        "rate": "-2%",
+        "pitch": "-1Hz",
+        "text": "Cuando sientas rigidez en el cuello, estira con suavidad y evita siempre los giros forzados."
+      }
+    ]
+  }
+}
